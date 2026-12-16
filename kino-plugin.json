@@ -1,7 +1,7 @@
 {
   "id": "truecaller",
   "name": "Truecaller",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "apiVersion": 14,
   "entry": "plugin.js",
   "description": "Busca el nombre de un número de teléfono usando Truecaller, en una pantalla propia.",
@@ -25,16 +25,10 @@
     ]
   },
   "secrets": {
-    "clientSecret": "kino-sealed:v1:U9AEmWt018tcF8V2Mh37zJsopXUDiNHkTkwwPUdiwAgGmtBv02KqAqL1gPfadGOEkAvVUbZVnZMfhFUQaKfE0sQzRfcqQq1-fq4F_omHsHiDVdm6Il0"
+    "clientSecret": "kino-sealed:v1:U9AEmWt018tcF8V2Mh37zJsopXUDiNHkTkwwPUdiwAgGmtBv02KqAqL1gPfadGOEkAvVUbZVnZMfhFUQaKfE0sQzRfcqQq1-fq4F_omHsHiDVdm6Il0",
+    "installationId": "kino-sealed:v1:bkroH8sxN0OGTpIlWVlwg2_5rNaDHsvRtjzoCJsg2nIV9gd_cMa_Rrabo6xqPgNQ92NsJJo_2ZoGX7NgxczYH9luAjYNDN63Ytl9r3u1HMhjy5--C5HMshdid8FwIEp65lMqoi8ZBXqQGLWgs5W-uF_M1MNzj-CuxbzHlJ-Ajpc_-3Y"
   },
   "settings": [
-    {
-      "key": "installationId",
-      "label": "Installation ID",
-      "type": "password",
-      "required": true,
-      "hint": "Bearer token del APK. Se rota al re-registrar; usa «Renovar» en la pantalla."
-    },
     {
       "key": "country",
       "label": "País por defecto",
@@ -45,6 +39,6 @@
   ],
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "fa0618ddea1b4103bf4a65a3bc09111e0865fcdb9ba4643d9b3841e006b17748c65c83371160faa3302da19635a9d3e96d9b42f9bc66dfb9629ecb35846c6d0a"
+    "value": "ff06248fa0e4cd44d21c882e56218faf015a35fdf95ee77d7dab5ffd751ef7071a267e8a2918a915ebd67b01fec9a1eceb1ee8f3742980dc47c04a1181266307"
   }
 }
