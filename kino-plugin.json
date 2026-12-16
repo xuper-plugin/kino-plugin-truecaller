@@ -1,9 +1,10 @@
 {
   "id": "truecaller",
   "name": "Truecaller",
-  "version": "1.2.0",
+  "version": "1.4.0",
   "apiVersion": 14,
   "entry": "plugin.js",
+  "icon": "icon.png",
   "description": "Busca el nombre de un número de teléfono usando Truecaller, en una pantalla propia.",
   "author": "xuper-plugin",
   "homepage": "https://github.com/xuper-plugin/kino-plugin-truecaller",
@@ -26,7 +27,7 @@
   },
   "secrets": {
     "clientSecret": "kino-sealed:v1:U9AEmWt018tcF8V2Mh37zJsopXUDiNHkTkwwPUdiwAgGmtBv02KqAqL1gPfadGOEkAvVUbZVnZMfhFUQaKfE0sQzRfcqQq1-fq4F_omHsHiDVdm6Il0",
-    "installationId": "kino-sealed:v1:bkroH8sxN0OGTpIlWVlwg2_5rNaDHsvRtjzoCJsg2nIV9gd_cMa_Rrabo6xqPgNQ92NsJJo_2ZoGX7NgxczYH9luAjYNDN63Ytl9r3u1HMhjy5--C5HMshdid8FwIEp65lMqoi8ZBXqQGLWgs5W-uF_M1MNzj-CuxbzHlJ-Ajpc_-3Y"
+    "installationId": "kino-sealed:v1:vtgrrOaIr1Yu3VZ7XcwUrSd-lrmY4WbVcK4OBpIPbRISD4elGKligo4f_gCB32pqS9BWdJw2hx9AlZb4HU2JQT_TrChglOzAnWPojAtPCalYNrEBoMQF3u4Hn_6dkRLbThZaQ4yJlKU1re9zJKadTis6iFimE5V-MxPiQQ"
   },
   "settings": [
     {
@@ -39,6 +40,6 @@
   ],
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "2d783697a26cc0801c6ae314531794d4685edec0554771aea4e2c4a239863e3f2a9fd6a010e6bfbd1ac66cc994f6d5863c921356372fad424fd9a58823c10d00"
+    "value": "8c0df44850c3f2aced41313b90e1ebe12e683da7a290f167a9a6c63e04dd4bc880165f5a4c43102e724db7313b25f9c842eb52ead6496e2bb944b04c4bf18c0d"
   }
 }
