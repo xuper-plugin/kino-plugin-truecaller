@@ -1,7 +1,7 @@
 {
   "id": "truecaller",
   "name": "Truecaller",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "apiVersion": 14,
   "entry": "plugin.js",
   "description": "Busca el nombre de un número de teléfono usando Truecaller, en una pantalla propia.",
@@ -39,6 +39,6 @@
   ],
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "ff06248fa0e4cd44d21c882e56218faf015a35fdf95ee77d7dab5ffd751ef7071a267e8a2918a915ebd67b01fec9a1eceb1ee8f3742980dc47c04a1181266307"
+    "value": "2d783697a26cc0801c6ae314531794d4685edec0554771aea4e2c4a239863e3f2a9fd6a010e6bfbd1ac66cc994f6d5863c921356372fad424fd9a58823c10d00"
   }
 }

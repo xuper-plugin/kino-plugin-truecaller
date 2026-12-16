@@ -4,6 +4,31 @@
 
 const UA = "Truecaller/26.48.7 (Android;12)";
 
+// Latinoamérica + EE. UU. (ISO 3166-1 alpha-2). Colombia primero.
+const COUNTRIES = [
+  { value: "CO", label: "Colombia" },
+  { value: "MX", label: "México", labelEn: "Mexico" },
+  { value: "AR", label: "Argentina" },
+  { value: "US", label: "Estados Unidos", labelEn: "United States" },
+  { value: "PE", label: "Perú", labelEn: "Peru" },
+  { value: "CL", label: "Chile" },
+  { value: "EC", label: "Ecuador" },
+  { value: "VE", label: "Venezuela" },
+  { value: "GT", label: "Guatemala" },
+  { value: "CU", label: "Cuba" },
+  { value: "BO", label: "Bolivia" },
+  { value: "DO", label: "República Dominicana", labelEn: "Dominican Republic" },
+  { value: "HN", label: "Honduras" },
+  { value: "PY", label: "Paraguay" },
+  { value: "NI", label: "Nicaragua" },
+  { value: "SV", label: "El Salvador" },
+  { value: "CR", label: "Costa Rica" },
+  { value: "PA", label: "Panamá", labelEn: "Panama" },
+  { value: "UY", label: "Uruguay" },
+  { value: "PR", label: "Puerto Rico" },
+  { value: "BR", label: "Brasil", labelEn: "Brazil" },
+];
+
 // kino.secret("installationId") devuelve "Bearer <token>" como valor completo del header.
 const bearer = () => ({ "user-agent": UA, "authorization": kino.secret("installationId"), "accept": "application/json" });
 
@@ -45,10 +70,10 @@ export async function screen({ state }) {
     type: "col",
     children: [
       { type: "form", key: "searchForm", onSubmit: "search", children: [
-        { type: "row", gap: 8, align: "end", padding: { left: 16, right: 16, top: 16 }, children: [
-          { type: "textInput", key: "q", label: "Número", labelEn: "Number", hint: "3154645234", weight: 1, required: true, maxLength: 24 },
-          { type: "textInput", key: "cc", label: "País", labelEn: "Country", value: state.country || "CO", maxLength: 2 },
-          { type: "button", label: "Buscar", labelEn: "Search", icon: "search", submit: true },
+        { type: "col", gap: 12, padding: { left: 16, right: 16, top: 16, bottom: 4 }, children: [
+          { type: "dropdown", key: "cc", label: "País", labelEn: "Country", value: state.country || "CO", options: COUNTRIES },
+          { type: "textInput", key: "q", label: "Número", labelEn: "Number", hint: "3154645234", required: true, maxLength: 24 },
+          { type: "button", label: "Buscar", labelEn: "Search", icon: "search", variant: "primary", submit: true },
         ] },
       ] },
       { type: "divider", key: "line" },
