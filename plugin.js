@@ -81,11 +81,18 @@ function infoOf(d) {
     title: p.dialingCode && p.nationalFormat ? "+" + p.dialingCode + " " + p.nationalFormat : p.e164Format,
     label: "Teléfono", labelEn: "Phone", copy: p.e164Format,
   }));
-  const a0 = (d.addresses || [])[0];
-  if (a0 && (a0.city || a0.countryCode)) {
-    const c = countryOf(a0.countryCode);
-    const tz = a0.timeZone ? " · UTC" + a0.timeZone : "";
-    rows.push({ title: [a0.city, c.label].filter(Boolean).join(", "), titleEn: [a0.city, c.labelEn || c.label].filter(Boolean).join(", "), label: "Ubicación" + tz, labelEn: "Location" + tz });
+  for (const a of d.addresses || []) {
+    if (!a) continue;
+    const c = countryOf(a.countryCode);
+    // "address" trae la dirección ya armada; si solo repite el código de país, se arma con las partes.
+    const full = typeof a.address === "string" && a.address.trim() !== (a.countryCode || "") ? a.address.trim() : "";
+    const street = full || [a.street, a.area, a.city, a.zipCode].filter(Boolean).join(", ");
+    const tz = a.timeZone ? " · UTC" + a.timeZone : "";
+    if (street) {
+      rows.push({ title: street, label: "Dirección · " + c.label + tz, labelEn: "Address · " + (c.labelEn || c.label) + tz, copy: street });
+    } else if (a.countryCode) {
+      rows.push({ title: c.label, titleEn: c.labelEn || c.label, label: "Ubicación" + tz, labelEn: "Location" + tz });
+    }
   }
   for (const e of d.internetAddresses || []) if (e && e.id && (e.service === "email" || e.id.includes("@"))) rows.push({ title: e.id, label: "Correo", labelEn: "Email", copy: e.id });
   if (d.jobTitle || d.companyName) rows.push({ title: [d.jobTitle, d.companyName].filter(Boolean).join(" · "), label: "Trabajo", labelEn: "Work" });
@@ -309,7 +316,8 @@ export async function screenEvent({ name, value, arg, state }) {
       const text = String(arg || "").slice(0, 200);
       if (!text) return null;
       // Kino muestra su propio aviso «Copiado: <label>».
-      return { go: { copy: { text, label: text.includes("@") ? "Correo" : "Número" } } };
+      const label = text.includes("@") ? "Correo" : /^\+?[\d\s]+$/.test(text) ? "Número" : "Dirección";
+      return { go: { copy: { text, label } } };
     }
 
     case "wa": {
