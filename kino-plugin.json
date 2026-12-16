@@ -1,0 +1,50 @@
+{
+  "id": "truecaller",
+  "name": "Truecaller",
+  "version": "1.0.0",
+  "apiVersion": 14,
+  "entry": "plugin.js",
+  "description": "Busca el nombre de un número de teléfono usando Truecaller, en una pantalla propia.",
+  "author": "xuper-plugin",
+  "homepage": "https://github.com/xuper-plugin/kino-plugin-truecaller",
+  "hosts": [
+    "account-noneu.truecaller.com",
+    "search5-noneu.truecaller.com"
+  ],
+  "capabilities": [
+    "screen"
+  ],
+  "screen": {
+    "label": "Truecaller",
+    "labelEn": "Truecaller",
+    "icon": "search",
+    "menuOpens": "screen",
+    "opensFrom": [
+      "menu",
+      "settings"
+    ]
+  },
+  "secrets": {
+    "clientSecret": "kino-sealed:v1:U9AEmWt018tcF8V2Mh37zJsopXUDiNHkTkwwPUdiwAgGmtBv02KqAqL1gPfadGOEkAvVUbZVnZMfhFUQaKfE0sQzRfcqQq1-fq4F_omHsHiDVdm6Il0"
+  },
+  "settings": [
+    {
+      "key": "installationId",
+      "label": "Installation ID",
+      "type": "password",
+      "required": true,
+      "hint": "Bearer token del APK. Se rota al re-registrar; usa «Renovar» en la pantalla."
+    },
+    {
+      "key": "country",
+      "label": "País por defecto",
+      "type": "text",
+      "default": "CO",
+      "hint": "Código ISO 3166-1 alpha-2 (CO, MX, US…)"
+    }
+  ],
+  "signature": {
+    "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
+    "value": "fa0618ddea1b4103bf4a65a3bc09111e0865fcdb9ba4643d9b3841e006b17748c65c83371160faa3302da19635a9d3e96d9b42f9bc66dfb9629ecb35846c6d0a"
+  }
+}
