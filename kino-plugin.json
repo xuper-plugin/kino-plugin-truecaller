@@ -1,7 +1,7 @@
 {
   "id": "truecaller",
   "name": "Truecaller",
-  "version": "1.5.2",
+  "version": "1.6.0",
   "discoverable": true,
   "apiVersion": 14,
   "entry": "plugin.js",
@@ -11,7 +11,8 @@
   "homepage": "https://github.com/xuper-plugin/kino-plugin-truecaller",
   "hosts": [
     "account-noneu.truecaller.com",
-    "search5-noneu.truecaller.com"
+    "search5-noneu.truecaller.com",
+    "raw.githubusercontent.com"
   ],
   "capabilities": [
     "screen"
@@ -41,6 +42,6 @@
   ],
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "b95eb10a2f7f6ef7002bff033f5ab6a72fa07e7b7de99046b92369a8d69545fd92aaa3c72a0fc8cea4be659e910bb2cc3ba2cfc0a06f0e9289b9f9c12e21f008"
+    "value": "0e2f434f215fd37ad08296dd49b007fa4edcf2a71cc78cc0025d5fec7e2db1702a99c89e446c47421ec5586b711044c7672391e368f5f07c3f8b9b95c3eb4701"
   }
 }
