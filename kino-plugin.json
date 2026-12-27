@@ -1,7 +1,7 @@
 {
   "id": "truecaller",
   "name": "Truecaller",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "discoverable": true,
   "apiVersion": 14,
   "entry": "plugin.js",
@@ -42,6 +42,6 @@
   ],
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "0e2f434f215fd37ad08296dd49b007fa4edcf2a71cc78cc0025d5fec7e2db1702a99c89e446c47421ec5586b711044c7672391e368f5f07c3f8b9b95c3eb4701"
+    "value": "9c244911475e1c5fa5d6fbda02cb60b2abc30e4ab240f544145cbd66c24a556ed9d4934ce9a5b3f3a0d0fe029a87305e021b0ac579054e03abbf06d17452160c"
   }
 }
