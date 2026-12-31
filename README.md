@@ -4,7 +4,8 @@ Identifica quién está detrás de un número de teléfono con Truecaller, en un
 
 ## Uso
 
-1. Instala el plugin en Kino (Ajustes ▸ Plugins ▸ `xuper-plugin/kino-plugin-truecaller`).
+1. Instala el plugin en Kino: **Plugins ▸ Agregar plugins ▸ +** (en la TV, **Ajustes ▸ Plugins ▸ +**), y escribe
+   `xuper-plugin/kino-plugin-truecaller`.
 2. Abre la pantalla «Truecaller», elige el país, escribe el número y pulsa **Buscar**.
 
 No hay nada que configurar: el token de Truecaller va sellado en el plugin.
@@ -36,8 +37,8 @@ Para probar en local, crea `.kino-secrets.json` (está en `.gitignore`) con los 
 ```
 node sdk/validate.mjs . --repo xuper-plugin/kino-plugin-truecaller
 node sdk/run.mjs . screen
-node sdk/run.mjs . screenEvent search --value '{"q":"3154645234","cc":"CO"}'
-node sdk/run.mjs . screenEvent search 'CO|3154645234'
+node sdk/run.mjs . screenEvent search --value '{"q":"3001234567","cc":"CO"}'
+node sdk/run.mjs . screenEvent search 'CO|3001234567'
 ```
 
 Para cambiar el token, séllalo de nuevo y reemplázalo en `kino-plugin.json`:
