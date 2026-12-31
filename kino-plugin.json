@@ -6,6 +6,7 @@
   "apiVersion": 14,
   "entry": "plugin.js",
   "icon": "icon.png",
+  "screenshots": ["previews/1.jpg", "previews/2.jpg"],
   "description": "Busca el nombre de un número de teléfono usando Truecaller, en una pantalla propia.",
   "author": "xuper-plugin",
   "homepage": "https://github.com/xuper-plugin/kino-plugin-truecaller",
